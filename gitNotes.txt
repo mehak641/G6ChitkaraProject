@@ -7,6 +7,9 @@ create a new file-> touch file name or echo > filename.
 to have all record of what do what then run git init.
 
 
-untracked area , stagging area , files to be commited
-add a file to stagging area by command git add ...
-add all file in stagging arera  --> git add .
+-untracked area , stagging area , files to be commited
+-add a file to stagging area by command git add ...
+-add all file in stagging area  --> git add .(jitni  bhi file hogi voh sari stagging m jayengi)
+-saving ur project permanently with a msg --> git commit -m "fhdf".
+-when u want to see all commits --> git log
+-shows u  which files are untracked /in stagging area / need to be commited-->git status
